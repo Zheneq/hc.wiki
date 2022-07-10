@@ -12,7 +12,7 @@ Current lobby to game server communication protocol is an ad-hoc solution so the
 * Build the project
 * Put `AtlasReactorConfig.json` into `Live\Config` inside your client installation.
 
-Now you should be able to run lobby server via `EvoS.Sandbox.exe` and game server and client via respective `Live\Win64\AtlasReactor.exe`.
+Now you should be able to run lobby server via `EvoS.Sandbox.exe` and game server and client via respective `Live\WinXX\AtlasReactor.exe`.
 Expected behaviour:
 * Lobby server opens a console window (see more [here](https://github.com/Zheneq/EvoS/releases/tag/dev-0.2))
 * Game server shows loading screen saying "Connected to bridge server"
