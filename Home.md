@@ -2,7 +2,7 @@
 Game server:
 * Create a full copy of your client installation (you don't have to copy `Logs` and `Replays` folders)
 * Build the project
-* Put the dll into `Live\Win64\AtlasReactor_Data\Managed`
+* Put the dll into `Live\WinXX\AtlasReactor_Data\Managed`
 * Put files from `Config` folder into `Live\Config`
 
 Then, you are going to need a lobby server.
