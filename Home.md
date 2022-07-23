@@ -6,9 +6,7 @@ Game server:
 * Put files from `Config` folder into `Live\Config`
 
 Then, you are going to need a lobby server.
-Current lobby to game server communication protocol is an ad-hoc solution so the process is a little bit janky.
 * Check out https://github.com/Zheneq/EvoS/tree/dev
-* Replace path in `BridgeServerProtocol.cs` with path to your game server installation.
 * Build the project
 * Put `AtlasReactorConfig.json` into `Live\Config` inside your client installation.
 
