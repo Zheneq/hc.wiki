@@ -6,7 +6,7 @@ Game server:
 * Put files from `Config` folder into `Live\Config`
 
 Then, you are going to need a lobby server.
-* Check out https://github.com/Zheneq/EvoS/tree/dev
+* Check out https://github.com/Zheneq/EvoS
 * Build the project
 * Put `AtlasReactorConfig.json` into `Live\Config` inside your client installation.
 
