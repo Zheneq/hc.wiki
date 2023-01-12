@@ -4,6 +4,7 @@ Game server:
 * Build the project
 * * Copy following dlls from `Live\WinXX\AtlasReactor_Data\Managed` into `dependencies` folder or reconfigure your project to use files from the game 
 installation.
+
 ![](https://user-images.githubusercontent.com/6827970/212095030-2aa4edbc-db5a-463c-9ba3-e9e7131d05a6.png)
 * Put the dll into `Live\WinXX\AtlasReactor_Data\Managed`
 * Put files from `Config` folder into `Live\Config`
