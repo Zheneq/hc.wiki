@@ -2,6 +2,7 @@
 Game server:
 * Create a full copy of your client installation (you don't have to copy `Logs` and `Replays` folders)
 * Build the project
+* * Select `Server Release` or `Server Debug` build configuration.
 * * Copy following dlls from `Live\WinXX\AtlasReactor_Data\Managed` into `dependencies` folder or reconfigure your project to use files from the game 
 installation.
 
