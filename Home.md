@@ -3,8 +3,8 @@ Game server:
 * Create a full copy of your client installation (you don't have to copy `Logs` and `Replays` folders)
 * Build the project
 * * Select `Server Release` or `Server Debug` build configuration.
-* * Copy following dlls from `Live\WinXX\AtlasReactor_Data\Managed` into `dependencies` folder or reconfigure your project to use files from the game 
-installation.
+* * ~~Copy following dlls from `Live\WinXX\AtlasReactor_Data\Managed` into `dependencies` folder or reconfigure your project to use files from the game installation.~~
+Binary dependencies are now included but you can still overwrite them if you want to make sure they haven't been tampered with.
 
 ![](https://user-images.githubusercontent.com/6827970/212095030-2aa4edbc-db5a-463c-9ba3-e9e7131d05a6.png)
 * Put the dll into `Live\WinXX\AtlasReactor_Data\Managed`
@@ -25,8 +25,8 @@ Note: tested on x64 build.
 
 
 # Branches
-* `server`: main branch
-* `client`: vanilla client code (or as close to it as possible)
+* `server`: Main branch. You can build vanilla client (or more realistically a version as close to it as possible), modified client, or server using different build configurations.
+* ~~`client`: Vanilla client code (or as close to it as possible).~~ No longer updated.
 
 # Comments
 ## At the beginning of the file
